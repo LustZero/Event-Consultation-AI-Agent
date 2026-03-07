@@ -1,1 +1,1 @@
-# Event-Consultation-AI-Agent
+# Competition-Consultation-AI-Agent
